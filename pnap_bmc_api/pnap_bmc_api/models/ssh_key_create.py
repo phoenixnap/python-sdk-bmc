@@ -37,15 +37,15 @@ class SshKeyCreate(BaseModel):
     @field_validator('name')
     def name_validate_regular_expression(cls, value):
         """Validates the regular expression"""
-        if not re.match(r"^(?!\s*$).+", value):
-            raise ValueError(r"must validate the regular expression /^(?!\s*$).+/")
+        if not re.match(r"^(?!\s*$).+$", value):
+            raise ValueError(r"must validate the regular expression /^(?!\s*$).+$/")
         return value
 
     @field_validator('key')
     def key_validate_regular_expression(cls, value):
         """Validates the regular expression"""
-        if not re.match(r"^(?!\s*$).+", value):
-            raise ValueError(r"must validate the regular expression /^(?!\s*$).+/")
+        if not re.match(r"^(?!\s*$).+$", value):
+            raise ValueError(r"must validate the regular expression /^(?!\s*$).+$/")
         return value
 
     model_config = ConfigDict(

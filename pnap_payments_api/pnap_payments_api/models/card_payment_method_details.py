@@ -36,8 +36,8 @@ class CardPaymentMethodDetails(BaseModel):
     @field_validator('last_four_digits')
     def last_four_digits_validate_regular_expression(cls, value):
         """Validates the regular expression"""
-        if not re.match(r"\d{4}$", value):
-            raise ValueError(r"must validate the regular expression /\d{4}$/")
+        if not re.match(r"^\d{4}$", value):
+            raise ValueError(r"must validate the regular expression /^\d{4}$/")
         return value
 
     model_config = ConfigDict(
