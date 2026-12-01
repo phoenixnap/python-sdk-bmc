@@ -1,7 +1,7 @@
 """
     Rancher Solution API
 
-    Simplify enterprise-grade Kubernetes cluster operations and management with Rancher on Bare Metal Cloud. Deploy Kubernetes clusters using a few API calls.<br> <br> <span class='pnap-api-knowledge-base-link'> Knowledge base articles to help you can be found <a href='https://phoenixnap.com/kb/rancher-bmc-integration-kubernetes' target='_blank'>here</a> </span><br> <br> <b>All URLs are relative to (https://api.phoenixnap.com/solutions/rancher/v1)</b> 
+    Simplify enterprise-grade Kubernetes cluster operations and management with Rancher on Bare Metal Cloud. Deploy Kubernetes clusters using a few API calls.<br> <br> <span class='pnap-api-knowledge-base-link'> Knowledge base articles to help you can be found <a href='https://phoenixnap.com/kb/rancher-bmc-integration-kubernetes' target='_blank'>here</a> </span><br> <br> <b>All URLs are relative to (https://api.phoenixnap.com/solutions/rancher/v1beta)</b> 
 
     The version of the OpenAPI document: 0.1
     Contact: support@phoenixnap.com
@@ -193,7 +193,7 @@ class Configuration:
     ) -> None:
         """Constructor
         """
-        self._base_path = "https://api.phoenixnap.com/solutions/rancher/v1" if host is None else host
+        self._base_path = "https://api.phoenixnap.com/solutions/rancher/v1beta" if host is None else host
         """Default Base url
         """
         self.server_index = 0 if server_index is None and host is None else server_index
@@ -524,7 +524,7 @@ class Configuration:
         """
         return [
             {
-                'url': "https://api.phoenixnap.com/solutions/rancher/v1",
+                'url': "https://api.phoenixnap.com/solutions/rancher/v1beta",
                 'description': "No description provided",
             }
         ]
